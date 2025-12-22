@@ -24,5 +24,5 @@
 
 ---
 
-💻 **“Coding isn’t just a job—it’s a craft!”**  
+💻 **“Coding isn’t just a job, it’s a craft!”**  
 
