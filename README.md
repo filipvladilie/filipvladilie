@@ -19,7 +19,6 @@
 
 ## 📫 Connect With Me  
 - 💼 [LinkedIn](https://linkedin.com/in/vladiliefilip)  
-- 🌐 [Portfolio](https://vladiliefilip.work)   
 - ✉️ [Email Me](mailto:vladiliefilip@gmail.com)
 
 ---
